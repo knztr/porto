@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bryant Kane Saputra — Portfolio</title>
+  <meta name="description" content="Portofolio modern Bryant Kane Saputra.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#">Bryant Kane Saputra</a>
+      <button class="nav-toggle" id="navToggle" aria-label="toggle navigation">☰</button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== BANNER ===== -->
+  <section class="banner">
+    <img src="IMG_20251023_093734_944.jpg" alt="Banner Bryant" class="banner-img">
+    <div class="banner-overlay"></div>
+  </section>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero container" id="home">
+    <div class="hero-left">
+      <h1>Hai, saya <span class="accent">Bryant</span></h1>
+      <p class="lead">Saya seorang <strong>Siswa SMP</strong> yang suka desain dan sedang belajar membuat website modern.</p>
+      <div class="hero-ctas">
+        <a href="#projects" class="btn primary">Lihat Project</a>
+        <a href="#contact" class="btn outline">Hubungi Saya</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="profile-card">
+        <img src="568554124_18027966959731726_7299463553324184435_n.jpg" alt="Foto Bryant" class="profile-img">
+        <div class="profile-meta">
+          <h3>Bryant Kane Saputra</h3>
+          <p>Siswa SMP kelas 8</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about container" id="about">
+    <h2>About</h2>
+    <p>Saya ingin menjadi seorang web developer dan UI designer yang kreatif dan modern.</p>
+    <div class="about-grid">
+      <div>
+        <h3>Experience</h3>
+        <p>Belajar membuat website menggunakan HTML, CSS, dan JavaScript.</p>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <p>Sekarang belajar di SMP kelas 8.</p>
+      </div>
+  </section>
+
+<!-- ===== HOBBY ===== -->
+<section class="hobby container" id="hobby">
+  <h2>Hobby</h2>
+  <div class="hobby-list">
+    <div class="hobby-item" data-gallery="desain">🎨 Desain Grafis</div>
+    <div class="hobby-item" data-gallery="foto">📸 Fotografi</div>
+
+  <!-- GALERI FOTO MUNCUL DI SINI -->
+  <div class="gallery hidden" id="gallery">
+    <h3 id="gallery-title"></h3>
+    <div class="gallery-grid" id="gallery-images"></div>
+  </div>
+</section>
+
+
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="projects container" id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <a href="https://8fascinating.netlify.app/" target="_blank" class="project-thumb">
+          <img src="logo.jpg" alt="8 FUN Website" class="project-thumb-img">
+        </a>
+        <div class="project-body">
+          <h3>8 FUN — Website Kelas</h3>
+          <p>Website sederhana yang menampilkan komitmen dan semangat kelas 8 FUN. Dibuat dengan HTML & CSS, di-hosting di Netlify.</p>
+          <div class="project-actions">
+            <a href="https://8fascinating.netlify.app/" class="btn primary" target="_blank">Kunjungi</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact container" id="contact">
+    <h2>Contact</h2>
+    <form id="contactForm" class="contact-form">
+      <div class="row">
+        <input type="text" name="name" placeholder="Nama" required>
+        <input type="email" name="email" placeholder="Email" required>
+      </div>
+      <textarea name="message" placeholder="Pesan kamu..." rows="4" required></textarea>
+      <button class="btn primary" type="submit">Kirim Pesan</button>
+    </form>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Bryant Kane Saputra. Dibuat dengan menggunakan HTML, CSS, dan JS.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
